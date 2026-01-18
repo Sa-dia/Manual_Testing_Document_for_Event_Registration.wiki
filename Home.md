@@ -1,4 +1,4 @@
-# Test Summary Report – Event Registration System
+# # Test Summary Report – Event Registration System
 
 ---
 
@@ -26,14 +26,7 @@ This report focuses on **manual testing** for different features.
 
 ## 3. Test Environment
 
-| Environment Component | Details |
-|----------------------|---------|
-| Operating System      | Windows 10 |
-| Browsers              | Chrome 143.0 |
-| Devices               | Laptop |
-| Database              | Db.sqlite3 |
-| Server                | Django Development Server / Node.js (Frontend) |
-| Testing Tools         | Manual Testing (no automation tools used) |
+<img width="721" height="266" alt="image" src="https://github.com/user-attachments/assets/63624c3f-20db-4c8d-837f-bc43337d41f4" />
 
 ---
 
@@ -60,11 +53,7 @@ This report focuses on **manual testing** for different features.
 
 ## 5. Defect Report
 
-| ID       | Description                                       | Severity | Status     | Linked Test Case |
-|----------|---------------------------------------------------|----------|-----------|-----------------|
-| DEF001   | System allows invalid username registration      | Moderate | Open      | TC005           |
-| DEF002   | Cannot verify admin login with valid credentials | Critical | Worked On | TC013           |
-| DEF003   | Cannot verify successful payment with valid details | Critical | Worked On | TC011           |
+<img width="788" height="297" alt="image" src="https://github.com/user-attachments/assets/ee92e289-4184-463e-b182-38c99d914b90" />
 
 **Defect Trends:**  
 - Most issues are related to **admin verification** and **payment validation**.  
@@ -73,10 +62,7 @@ This report focuses on **manual testing** for different features.
 ---
 
 ## 6. Test Results Summary
-- Total Test Cases: 14  
-- Passed: 9  
-- Failed: 5  
-- Critical Defects: 2  
+<img width="721" height="455" alt="image" src="https://github.com/user-attachments/assets/6efe5a24-81aa-4664-bbab-4261005cbb45" />
 
 ---
 
